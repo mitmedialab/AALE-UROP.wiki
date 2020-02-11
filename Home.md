@@ -1,3 +1,12 @@
 Welcome to the AALE-UROP wiki!
 
 Rough initial approach statement: Basically, it will revolve around setting up some code that can take standard data from a form (we'll probably use DocAssemble for this but technically don't need to in order to get the automated web transaction done) and we need to set up a straw man server to act as the governmental "secretary of state" corporations division form-based process (could just be a node server at a different IP address on the same server, in a pinch).  
+
+Start:
+
+Create containers (Docker?)
+Database
+Web scraper
+Logging
+Maybe add API (for business)
+
