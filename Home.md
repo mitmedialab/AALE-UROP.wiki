@@ -4,9 +4,9 @@ Rough initial approach statement: Basically, it will revolve around setting up s
 
 Start:
 
-Create containers (Docker?)
-Database
-Web scraper
-Logging
-Maybe add API (for business)
+* Create containers (Docker?)
+* Database
+* Web scraper
+* Logging
+* Maybe add API (for business)
 
